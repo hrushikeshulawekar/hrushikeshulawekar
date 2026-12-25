@@ -24,6 +24,15 @@ Email Me 👉 ✉️ **hrushikesh.s.ulawekar@gmail.com** For Collaboration/Proje
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
+## 🔐 My Engineering Interests
+
+- Infrastructure as Code and Cloud Automation
+- Secure CI/CD Pipeline Implementation
+- Kubernetes and Container Security
+- Vulnerability Scanning and SBOM
+- Observability and Application Monitoring
+- ITSM and Production Incident Management
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
